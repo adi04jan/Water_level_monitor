@@ -1,0 +1,6 @@
+credential.h
+local.h
+*.bin
+build*/
+HANDOFF.md
+__pycache__/
